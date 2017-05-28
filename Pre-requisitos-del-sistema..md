@@ -1,0 +1,1 @@
+Consultar el archivo [README.md](https://github.com/rodgutiv/SOSMujer/blob/master/README.md) acerca de las tecnologías necesarias para descargar y trabajar sobre el código fuente el proyecto.
