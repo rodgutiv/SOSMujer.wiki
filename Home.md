@@ -1,3 +1,5 @@
+![](https://github.com/rodgutiv/SOSMujer/blob/master/AppMovil/sosmujer/www/img/sos.png)
+
 Bienvenido(a) a la wiki oficial del proyecto SOS Mujer (v1.0, 2017)!
 
 SOS Mujer es un proyecto open-source y de libre licencia, sin fines de lucro, desarrollado en el marco del Hackatón Morelia 2017, concursando dentro de la categoría "Mujer Alerta".
